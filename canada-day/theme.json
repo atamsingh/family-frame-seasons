@@ -1,0 +1,48 @@
+{
+  "id": "canada-day",
+  "name": "Canada Day",
+  "description": "Red maple leaves over mountains and a lake",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.1)",
+    "--font-display": "Bricolage Grotesque Variable"
+  },
+  "looks": [
+    {
+      "from": 6,
+      "dark": false,
+      "vars": {
+        "--backdrop": "url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#ffffff, #fdeae7 40%, #f3b4ae 74%)",
+        "--bg": "#fff8f7",
+        "--card": "#ffffff",
+        "--field": "#f8e5e2",
+        "--ink": "#331013",
+        "--dim": "#70474a",
+        "--line": "#ecc8c5",
+        "--accent": "#bd0d26",
+        "--on-accent": "#ffffff",
+        "--danger": "#8a3a00",
+        "--card-shadow": "0 6px 22px rgb(128 16 28 / 0.2)"
+      }
+    },
+    {
+      "from": 20,
+      "dark": true,
+      "vars": {
+        "--backdrop": "url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#070a1d, #141b44 45%, #3b4279 78%)",
+        "--bg": "#0f1433",
+        "--card": "#171d44",
+        "--field": "#2f376b",
+        "--ink": "#ffffff",
+        "--dim": "#c2c8e4",
+        "--line": "#48508a",
+        "--accent": "#ff959b",
+        "--on-accent": "#3a0610",
+        "--danger": "#ffc48a",
+        "--card-border": "calc(var(--cell, 60px) * 0.025) solid rgb(255 149 155 / 0.45)",
+        "--card-shadow": "0 6px 24px rgb(0 0 14 / 0.45)"
+      }
+    }
+  ]
+}

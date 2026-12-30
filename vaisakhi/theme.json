@@ -1,0 +1,50 @@
+{
+  "id": "vaisakhi",
+  "name": "Vaisakhi",
+  "description": "Ripe wheat, kites, marigolds and a dhol",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.18)",
+    "--font-display": "Fredoka Variable"
+  },
+  "looks": [
+    {
+      "from": 6,
+      "dark": false,
+      "cards": ["#fffaea", "#fff1d2", "#fdf0e4"],
+      "vars": {
+        "--backdrop": "url(top-day.svg) top / auto 14% repeat-x, url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#ff9d1c, #ffc33f 35%, #ffe9a3 72%)",
+        "--bg": "#fff8e6",
+        "--card": "#fffaea",
+        "--field": "#fbeac4",
+        "--ink": "#3b1c08",
+        "--dim": "#744d26",
+        "--line": "#ecd29a",
+        "--accent": "#a83208",
+        "--on-accent": "#ffffff",
+        "--danger": "#a3123c",
+        "--card-shadow": "0 6px 22px rgb(128 66 4 / 0.26)"
+      }
+    },
+    {
+      "from": 19,
+      "dark": true,
+      "cards": ["#0f3a42", "#4a2414"],
+      "vars": {
+        "--backdrop": "url(top-night.svg) top / auto 14% repeat-x, url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#06222c, #0f4450 45%, #3a7d74 74%)",
+        "--bg": "#0b2a32",
+        "--card": "#0f3a42",
+        "--field": "#2c4f4e",
+        "--ink": "#fff6df",
+        "--dim": "#ddd0ae",
+        "--line": "#5a6e5c",
+        "--accent": "#ffb83d",
+        "--on-accent": "#33190a",
+        "--danger": "#ffb3a4",
+        "--card-border": "calc(var(--cell, 60px) * 0.025) solid rgb(255 184 61 / 0.5)",
+        "--card-shadow": "0 6px 24px rgb(0 14 18 / 0.45)"
+      }
+    }
+  ]
+}

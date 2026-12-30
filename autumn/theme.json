@@ -1,0 +1,48 @@
+{
+  "id": "autumn",
+  "name": "Autumn",
+  "description": "Woods in every colour, falling leaves, and a harvest moon",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.16)",
+    "--font-display": "Bricolage Grotesque Variable"
+  },
+  "looks": [
+    {
+      "from": 7,
+      "dark": false,
+      "vars": {
+        "--backdrop": "url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#9dc4c4, #d9e0c8 45%, #f7ead0 68%)",
+        "--bg": "#faf4e8",
+        "--card": "#fffbf2",
+        "--field": "#f1e5cd",
+        "--ink": "#33200f",
+        "--dim": "#6b523a",
+        "--line": "#dccbab",
+        "--accent": "#9c3a10",
+        "--on-accent": "#ffffff",
+        "--danger": "#a01a2c",
+        "--card-shadow": "0 6px 22px rgb(92 56 20 / 0.22)"
+      }
+    },
+    {
+      "from": 18,
+      "dark": true,
+      "vars": {
+        "--backdrop": "url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#1a1230, #3f2245 40%, #8a4346 70%)",
+        "--bg": "#20131f",
+        "--card": "#3b222f",
+        "--field": "#4a2f38",
+        "--ink": "#fff0dc",
+        "--dim": "#d6b99f",
+        "--line": "#65434a",
+        "--accent": "#ffb454",
+        "--on-accent": "#2e1608",
+        "--danger": "#ffa296",
+        "--card-border": "calc(var(--cell, 60px) * 0.02) solid rgb(255 180 84 / 0.3)",
+        "--card-shadow": "0 6px 24px rgb(14 4 12 / 0.4)"
+      }
+    }
+  ]
+}

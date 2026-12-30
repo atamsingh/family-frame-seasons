@@ -1,0 +1,49 @@
+{
+  "id": "easter",
+  "name": "Easter",
+  "description": "Painted eggs in the grass, daffodils and a rabbit",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.32)",
+    "--font-display": "Patrick Hand"
+  },
+  "looks": [
+    {
+      "from": 7,
+      "dark": false,
+      "cards": ["#fffdfa", "#fff7dc", "#f6effe", "#eaf7ef"],
+      "vars": {
+        "--backdrop": "url(top-day.svg) top / auto 11% repeat-x, url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#c9b6f0, #e9def8 45%, #fff3d0 72%)",
+        "--bg": "#fbf7ff",
+        "--card": "#fffdfa",
+        "--field": "#ece3f8",
+        "--ink": "#33234a",
+        "--dim": "#65537c",
+        "--line": "#d8cae8",
+        "--accent": "#7a3bb0",
+        "--on-accent": "#ffffff",
+        "--danger": "#b0263a",
+        "--card-shadow": "0 6px 22px rgb(84 56 120 / 0.2)"
+      }
+    },
+    {
+      "from": 19,
+      "dark": true,
+      "cards": ["#2f2758", "#33305f", "#3a2856"],
+      "vars": {
+        "--backdrop": "url(top-night.svg) top / auto 11% repeat-x, url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#1f1a45, #453a78 45%, #8a78b0 74%)",
+        "--bg": "#241d47",
+        "--card": "#2f2758",
+        "--field": "#483d78",
+        "--ink": "#faf5ff",
+        "--dim": "#cbc0e2",
+        "--line": "#62569a",
+        "--accent": "#ffe08a",
+        "--on-accent": "#2f2350",
+        "--danger": "#ffaab4",
+        "--card-shadow": "0 6px 24px rgb(14 8 36 / 0.4)"
+      }
+    }
+  ]
+}

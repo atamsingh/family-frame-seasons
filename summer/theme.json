@@ -1,0 +1,48 @@
+{
+  "id": "summer",
+  "name": "Summer",
+  "description": "Sailing boats on the lake, and the sun going down behind them",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.26)",
+    "--font-display": "Fredoka Variable"
+  },
+  "looks": [
+    {
+      "from": 6,
+      "dark": false,
+      "vars": {
+        "--backdrop": "url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#2f9fe0, #7ccdf0 40%, #d6f2f7 70%)",
+        "--bg": "#effafd",
+        "--card": "#ffffff",
+        "--field": "#def1f7",
+        "--ink": "#0c3044",
+        "--dim": "#3f6071",
+        "--line": "#b9dce8",
+        "--accent": "#0b6285",
+        "--on-accent": "#ffffff",
+        "--danger": "#b1301c",
+        "--card-shadow": "0 6px 22px rgb(8 74 110 / 0.2)"
+      }
+    },
+    {
+      "from": 20,
+      "dark": true,
+      "vars": {
+        "--backdrop": "url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#1f1a4d, #6a3170 38%, #d85c68 58%, #ff9d5c 72%)",
+        "--bg": "#231a44",
+        "--card": "#33245a",
+        "--field": "#47336d",
+        "--ink": "#fff2e6",
+        "--dim": "#d6bfd0",
+        "--line": "#5f4783",
+        "--accent": "#ffbe73",
+        "--on-accent": "#33163a",
+        "--danger": "#ffa3a3",
+        "--card-border": "calc(var(--cell, 60px) * 0.02) solid rgb(255 190 115 / 0.28)",
+        "--card-shadow": "0 6px 24px rgb(22 6 40 / 0.35)"
+      }
+    }
+  ]
+}

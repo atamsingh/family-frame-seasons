@@ -1,0 +1,49 @@
+{
+  "id": "winter",
+  "name": "Winter",
+  "description": "White birches in the snow, and northern lights in the evening",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.2)",
+    "--font-display": "Bricolage Grotesque Variable"
+  },
+  "looks": [
+    {
+      "from": 7,
+      "dark": false,
+      "vars": {
+        "--backdrop": "url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#9cc2de, #cfe2ef 55%, #eaf2f8 75%)",
+        "--bg": "#eef5fa",
+        "--card": "#fbfdff",
+        "--field": "#e3edf5",
+        "--ink": "#14283c",
+        "--dim": "#47607a",
+        "--line": "#c5d6e4",
+        "--accent": "#b01c30",
+        "--on-accent": "#ffffff",
+        "--danger": "#9c3210",
+        "--card-border": "calc(var(--cell, 60px) * 0.02) solid #c3d7e7",
+        "--card-shadow": "0 6px 22px rgb(38 74 110 / 0.2)"
+      }
+    },
+    {
+      "from": 17,
+      "dark": true,
+      "vars": {
+        "--backdrop": "url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#060f29, #0e2148 45%, #1c4166 72%)",
+        "--bg": "#0a1631",
+        "--card": "#17305a",
+        "--field": "#22396a",
+        "--ink": "#eef5ff",
+        "--dim": "#b0c4e2",
+        "--line": "#35507f",
+        "--accent": "#7ce7c4",
+        "--on-accent": "#06251f",
+        "--danger": "#ffa39c",
+        "--card-border": "calc(var(--cell, 60px) * 0.02) solid rgb(140 178 226 / 0.35)",
+        "--card-shadow": "0 6px 24px rgb(0 4 20 / 0.4)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "diwali",
+  "name": "Diwali",
+  "description": "Lamps on every roof, rangoli and marigolds",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.2)",
+    "--font-display": "Fredoka Variable"
+  },
+  "looks": [
+    {
+      "from": 7,
+      "dark": false,
+      "cards": ["#fff9ee", "#fff0dc", "#ffeef0"],
+      "vars": {
+        "--backdrop": "url(top-day.svg) top / auto 20% repeat-x, url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#cc2468, #ee5f6c 45%, #ffb07a 76%)",
+        "--bg": "#fff5ea",
+        "--card": "#fff9ee",
+        "--field": "#fde4d2",
+        "--ink": "#3d0d2c",
+        "--dim": "#7a4360",
+        "--line": "#efc6b4",
+        "--accent": "#a8145a",
+        "--on-accent": "#ffffff",
+        "--danger": "#a03000",
+        "--card-shadow": "0 6px 22px rgb(110 14 60 / 0.3)"
+      }
+    },
+    {
+      "from": 17,
+      "dark": true,
+      "cards": ["#29104a", "#43123f"],
+      "vars": {
+        "--backdrop": "url(top-night.svg) top / auto 20% repeat-x, url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#0e0726, #2a0f4d 45%, #6b2464 78%)",
+        "--bg": "#1c0b36",
+        "--card": "#29104a",
+        "--field": "#48246e",
+        "--ink": "#fff4e2",
+        "--dim": "#dcbfd8",
+        "--line": "#6b4288",
+        "--accent": "#ffc247",
+        "--on-accent": "#36100a",
+        "--danger": "#ffabab",
+        "--card-border": "calc(var(--cell, 60px) * 0.025) solid rgb(255 194 71 / 0.5)",
+        "--card-shadow": "0 6px 24px rgb(8 0 20 / 0.5)"
+      }
+    }
+  ]
+}

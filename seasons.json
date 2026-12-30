@@ -1,0 +1,51 @@
+{
+  "name": "Seasons",
+  "description": "The four seasons and eight holidays, each with its own look and screensaver",
+  "version": "1.0.0",
+  "contract": 1,
+  "screensaver": "screensaver.js",
+  "days": [
+    { "id": "winter", "name": "Winter", "when": "12-01 to 02-29", "theme": "winter", "show": { "scene": "snow" } },
+    { "id": "spring", "name": "Spring", "when": "03-01 to 05-31", "theme": "spring", "show": { "scene": "petals" } },
+    { "id": "summer", "name": "Summer", "when": "06-01 to 08-31", "theme": "summer", "show": { "scene": "fireflies" } },
+    { "id": "autumn", "name": "Autumn", "when": "09-01 to 11-30", "theme": "autumn", "show": { "scene": "leaves" } },
+    { "id": "new-year", "name": "New Year", "when": "12-31 to 01-01", "theme": "new-year", "show": { "scene": "fireworks" } },
+    {
+      "id": "lunar-new-year", "name": "Lunar New Year", "theme": "lunar-new-year", "show": { "scene": "lanterns" },
+      "when": {
+        "2027": "02-03 to 02-12",
+        "2028": "01-23 to 02-01",
+        "2029": "02-10 to 02-19",
+        "2030": "01-31 to 02-09",
+        "2031": "01-20 to 01-29",
+        "2032": "02-08 to 02-17"
+      }
+    },
+    {
+      "id": "easter", "name": "Easter", "theme": "easter", "show": { "scene": "eggs" },
+      "when": {
+        "2027": "03-21 to 03-29",
+        "2028": "04-09 to 04-17",
+        "2029": "03-25 to 04-02",
+        "2030": "04-14 to 04-22",
+        "2031": "04-11 to 04-13",
+        "2032": "03-21 to 03-29"
+      }
+    },
+    { "id": "vaisakhi", "name": "Vaisakhi", "when": "04-11 to 04-14", "theme": "vaisakhi", "show": { "scene": "kites" } },
+    { "id": "canada-day", "name": "Canada Day", "when": "06-29 to 07-01", "theme": "canada-day", "show": { "scene": "maple" } },
+    { "id": "halloween", "name": "Halloween", "when": "10-15 to 10-31", "theme": "halloween", "show": { "scene": "spooks" } },
+    {
+      "id": "diwali", "name": "Diwali", "theme": "diwali", "show": { "scene": "diyas" },
+      "when": {
+        "2027": "10-25 to 10-30",
+        "2028": "10-14 to 10-19",
+        "2029": "11-02 to 11-07",
+        "2030": "10-22 to 10-27",
+        "2031": "11-10 to 11-15",
+        "2032": "11-01 to 11-04"
+      }
+    },
+    { "id": "christmas", "name": "Christmas", "when": "12-01 to 12-30", "theme": "christmas", "show": { "scene": "lights" } }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lunar-new-year",
+  "name": "Lunar New Year",
+  "description": "Red lanterns, plum blossom and lucky clouds",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.12)",
+    "--font-display": "Bricolage Grotesque Variable"
+  },
+  "looks": [
+    {
+      "from": 7,
+      "dark": false,
+      "vars": {
+        "--backdrop": "url(top-day.svg) top / 100% 100% no-repeat, url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#f9e2c4, #fdf0de 45%, #fbe0c8 75%)",
+        "--bg": "#fdf4e7",
+        "--card": "#fffaf1",
+        "--field": "#f8e6d1",
+        "--ink": "#3a120f",
+        "--dim": "#79473d",
+        "--line": "#ebccb0",
+        "--accent": "#b3141f",
+        "--on-accent": "#fff6e0",
+        "--danger": "#8a3a00",
+        "--card-border": "calc(var(--cell, 60px) * 0.025) solid #e2b35c",
+        "--card-shadow": "0 6px 22px rgb(128 36 20 / 0.2)"
+      }
+    },
+    {
+      "from": 17,
+      "dark": true,
+      "vars": {
+        "--backdrop": "url(top-night.svg) top / 100% 100% no-repeat, url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#2b050d, #5c0e18 45%, #8f2422 75%)",
+        "--bg": "#34070f",
+        "--card": "#4d0c16",
+        "--field": "#711e26",
+        "--ink": "#fff3de",
+        "--dim": "#f0c5ab",
+        "--line": "#8f4038",
+        "--accent": "#ffcb66",
+        "--on-accent": "#3d0a0a",
+        "--danger": "#ffc0b0",
+        "--card-border": "calc(var(--cell, 60px) * 0.025) solid rgb(243 189 85 / 0.6)",
+        "--card-shadow": "0 6px 24px rgb(24 0 4 / 0.45)"
+      }
+    }
+  ]
+}

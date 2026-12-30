@@ -1,0 +1,48 @@
+{
+  "id": "halloween",
+  "name": "Halloween",
+  "description": "Pumpkins, bats and shy ghosts by the house on the hill",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.12)",
+    "--font-display": "Cabin Sketch"
+  },
+  "looks": [
+    {
+      "from": 7,
+      "dark": false,
+      "vars": {
+        "--backdrop": "url(web-day.svg) left top / auto 16% no-repeat, url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#e2621a, #f59a36 45%, #ffd07a 72%)",
+        "--bg": "#fff3e0",
+        "--card": "#fff8ea",
+        "--field": "#fbe3c4",
+        "--ink": "#2c1236",
+        "--dim": "#654566",
+        "--line": "#e6c59e",
+        "--accent": "#a63f00",
+        "--on-accent": "#ffffff",
+        "--danger": "#a3123c",
+        "--card-shadow": "0 6px 22px rgb(76 24 36 / 0.3)"
+      }
+    },
+    {
+      "from": 17,
+      "dark": true,
+      "vars": {
+        "--backdrop": "url(web-night.svg) left top / auto 16% no-repeat, url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#0c0619, #2a1650 45%, #5d3a8c 74%)",
+        "--bg": "#160c29",
+        "--card": "#20123a",
+        "--field": "#3b2660",
+        "--ink": "#fdf3ff",
+        "--dim": "#cab4e2",
+        "--line": "#573d80",
+        "--accent": "#ff9d3f",
+        "--on-accent": "#2a0f05",
+        "--danger": "#ffa3b8",
+        "--card-border": "calc(var(--cell, 60px) * 0.025) solid rgb(255 157 63 / 0.4)",
+        "--card-shadow": "0 6px 24px rgb(4 0 12 / 0.5)"
+      }
+    }
+  ]
+}

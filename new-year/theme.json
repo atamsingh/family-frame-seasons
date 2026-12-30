@@ -1,0 +1,49 @@
+{
+  "id": "new-year",
+  "name": "New Year",
+  "description": "Quiet fireworks over the city, and confetti",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.14)",
+    "--font-display": "Bricolage Grotesque Variable"
+  },
+  "looks": [
+    {
+      "from": 7,
+      "dark": false,
+      "vars": {
+        "--backdrop": "url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#efe2cb, #fbf4e8 50%, #f3e4cc 80%)",
+        "--bg": "#fbf6ec",
+        "--card": "#fffdf8",
+        "--field": "#f3ead8",
+        "--ink": "#2b2413",
+        "--dim": "#675b41",
+        "--line": "#ddceb0",
+        "--accent": "#805a08",
+        "--on-accent": "#ffffff",
+        "--danger": "#a3271b",
+        "--card-border": "calc(var(--cell, 60px) * 0.02) solid #d9bd80",
+        "--card-shadow": "0 6px 22px rgb(102 76 22 / 0.18)"
+      }
+    },
+    {
+      "from": 17,
+      "dark": true,
+      "vars": {
+        "--backdrop": "url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#050817, #0d1538 50%, #26305f 90%)",
+        "--bg": "#0a1026",
+        "--card": "#121a38",
+        "--field": "#26305a",
+        "--ink": "#fffaf0",
+        "--dim": "#bfc3dc",
+        "--line": "#424c78",
+        "--accent": "#ffd57a",
+        "--on-accent": "#2b1e05",
+        "--danger": "#ffa19a",
+        "--card-border": "calc(var(--cell, 60px) * 0.02) solid rgb(255 213 122 / 0.5)",
+        "--card-shadow": "0 6px 24px rgb(0 0 0 / 0.45)"
+      }
+    }
+  ]
+}

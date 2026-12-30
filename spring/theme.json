@@ -1,0 +1,48 @@
+{
+  "id": "spring",
+  "name": "Spring",
+  "description": "An orchard in blossom, tulips, and petals on the wind",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.3)",
+    "--font-display": "Patrick Hand"
+  },
+  "looks": [
+    {
+      "from": 6,
+      "dark": false,
+      "vars": {
+        "--backdrop": "url(top-day.svg) top / 100% 100% no-repeat, url(scene-day.svg) bottom / 100% 100% no-repeat, linear-gradient(#a9dbe6, #dff1ec 45%, #fdeef0 70%)",
+        "--bg": "#f6faf3",
+        "--card": "#fffefb",
+        "--field": "#e9f3e4",
+        "--ink": "#23331f",
+        "--dim": "#50664c",
+        "--line": "#cbdec4",
+        "--accent": "#b3265c",
+        "--on-accent": "#ffffff",
+        "--danger": "#a3310c",
+        "--card-shadow": "0 6px 22px rgb(84 66 84 / 0.18)"
+      }
+    },
+    {
+      "from": 19,
+      "dark": true,
+      "vars": {
+        "--backdrop": "url(top-night.svg) top / 100% 100% no-repeat, url(scene-night.svg) bottom / 100% 100% no-repeat, linear-gradient(#231f45, #56406f 45%, #a8708f 72%)",
+        "--bg": "#241d3c",
+        "--card": "#372b56",
+        "--field": "#463865",
+        "--ink": "#fdf1f6",
+        "--dim": "#d2bcd2",
+        "--line": "#5d4b7b",
+        "--accent": "#ffafc9",
+        "--on-accent": "#3a1230",
+        "--danger": "#ffb08c",
+        "--card-border": "calc(var(--cell, 60px) * 0.02) solid rgb(255 175 201 / 0.28)",
+        "--card-shadow": "0 6px 24px rgb(18 8 34 / 0.35)"
+      }
+    }
+  ]
+}
